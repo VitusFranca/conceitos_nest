@@ -1,0 +1,20 @@
+
+### AppControllerGetHello
+
+# @name AppControllerGetHello
+GET http://localhost:3000/home/hello
+
+### ExemploDeRota
+
+# @name ExemploDeRota
+GET http://localhost:3000/home/exemplo
+
+### ConceitosManualController Home
+
+# @name ConceitosManualController
+GET http://localhost:3000/conceitos-manual
+
+### ConceitosAutomaticoController Home
+
+# @name ConceitosAutomaticoController
+GET http://localhost:3000/conceitos-automatico
